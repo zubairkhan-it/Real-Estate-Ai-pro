@@ -3,3 +3,13 @@ joblib
 scikit-learn
 pandas
 numpy
+streamlit
+joblib
+scikit-learn
+pandas
+numpy
+folium
+streamlit-folium
+plotly
+requests
+geopy
