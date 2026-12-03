@@ -1,0 +1,801 @@
+property_type,price,location,city,baths,purpose,bedrooms,Area_in_Marla,actual_price_lakhs,pred_ensemble_lakhs
+House,2700000,Chakra Road,Rawalpindi,2,For Sale,3,2.8,27.0,28.47
+Flat,27000000,Cantt,Karachi,3,For Sale,3,10.0,270.0,289.13
+Flat,28500000,Clifton,Karachi,4,For Sale,3,7.6,285.0,270.14
+House,4000000,Friends Colony,Rawalpindi,1,For Sale,4,4.5,40.0,40.32
+House,12000000,Izmir Town,Lahore,4,For Sale,3,5.0,120.0,119.74
+House,3500000,Al Hafeez Gardens,Lahore,2,For Sale,2,2.0,35.0,36.17
+Flat,2200000,PWD Road,Islamabad,1,For Sale,1,1.5,22.0,20.99
+Flat,6500000,Nazimabad,Karachi,2,For Sale,2,4.4,65.0,68.51
+House,7500000,Tench Bhata,Rawalpindi,6,For Sale,5,4.0,75.0,78.31
+House,6500000,Khayaban-e-Amin,Lahore,2,For Sale,3,5.0,65.0,60.94
+House,3500000,Ghaziabad,Lahore,2,For Sale,3,2.5,35.0,33.97
+House,32500000,E-11,Islamabad,5,For Sale,5,9.0,325.0,341.63
+House,15200000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,152.0,153.08
+House,10000000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,4,7.0,100.0,100.14
+House,17500000,North Karachi,Karachi,5,For Sale,6,4.8,175.0,174.21
+House,7000000,Chandni Chowk,Rawalpindi,3,For Sale,3,5.0,70.0,70.1
+House,6500000,Sanda,Lahore,2,For Sale,4,5.0,65.0,66.51
+Flat,6700000,Bahria Town Karachi,Karachi,2,For Sale,2,5.1,67.0,70.09
+House,4800000,Misryal Road,Rawalpindi,3,For Sale,2,5.0,48.0,46.97
+Flat,6500000,Federal B Area,Karachi,3,For Sale,3,4.7,65.0,66.18
+House,15000000,Gulshan Abad,Rawalpindi,3,For Sale,3,20.0,150.0,157.79
+House,8000000,Rasool Park,Faisalabad,3,For Sale,3,5.0,80.0,86.09
+House,33000000,Bahria Town,Lahore,7,For Sale,5,20.0,330.0,311.91
+Flat,26500000,Shaheed Millat Road,Karachi,4,For Sale,3,7.6,265.0,279.62
+House,32500000,Bahria Town Rawalpindi,Rawalpindi,7,For Sale,6,16.0,325.0,327.77
+House,15500000,DHA Defence,Lahore,3,For Sale,3,5.0,155.0,165.68
+House,31000000,Askari 14,Rawalpindi,4,For Sale,4,18.0,310.0,314.23
+House,6000000,Prime Homes 1,Lahore,3,For Sale,3,4.0,60.0,61.43
+House,37000000,DHA Defence,Lahore,5,For Sale,5,20.0,370.0,392.68
+Flat,12000000,Aisha Manzil,Karachi,3,For Sale,3,6.4,120.0,116.45
+House,14500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,145.0,135.63
+House,34000000,Divine Gardens,Lahore,7,For Sale,6,14.0,340.0,355.15
+House,15000000,Sabzazar Scheme,Lahore,7,For Sale,5,5.0,150.0,158.27
+House,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,140.0,151.15
+Upper Portion,20000000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,10.8,200.0,213.29
+House,22500000,Federal B Area,Karachi,2,For Sale,3,8.0,225.0,219.03
+Flat,17700000,Askari,Lahore,3,For Sale,3,11.0,177.0,182.03
+Flat,2400000,Eden,Lahore,1,For Sale,2,3.0,24.0,22.54
+Flat,6500000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.4,65.0,67.65
+House,13000000,Faisal Colony,Rawalpindi,4,For Sale,4,8.0,130.0,120.16
+Flat,11500000,DHA Defence,Karachi,2,For Sale,2,4.2,115.0,114.66
+Flat,3500000,Bahria Town Rawalpindi,Rawalpindi,1,For Sale,1,2.9,35.0,33.29
+House,17500000,Bahria Town,Lahore,7,For Sale,5,10.0,175.0,163.26
+House,16000000,Sabzazar Scheme,Lahore,4,For Sale,4,8.0,160.0,172.72
+Flat,7500000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,4.2,75.0,79.56
+House,16500000,Margalla Town,Islamabad,5,For Sale,5,5.0,165.0,153.87
+House,9500000,Scheme 33,Karachi,2,For Sale,2,4.8,95.0,95.08
+House,10000000,Bahria Town Karachi,Karachi,3,For Sale,3,9.4,100.0,93.15
+Flat,14900000,Bahria Town Karachi,Karachi,3,For Sale,3,7.3,149.0,151.79
+House,9200000,Al Rehman Garden,Lahore,3,For Sale,4,5.0,92.0,87.51
+House,26000000,Scheme 33,Karachi,7,For Sale,6,9.6,260.0,244.09
+Flat,21000000,Jamshed Town,Karachi,3,For Sale,3,7.3,210.0,207.11
+Flat,6500000,DHA Defence,Karachi,2,For Sale,2,4.0,65.0,60.81
+House,19500000,Bahria Orchard,Lahore,4,For Sale,4,20.0,195.0,192.23
+House,5500000,Shalimar Town,Lahore,3,For Sale,1,4.0,55.0,55.53
+House,5200000,Cantt,Lahore,2,For Sale,2,2.5,52.0,55.28
+House,19200000,DHA Defence,Islamabad,3,For Sale,3,11.0,192.0,201.39
+House,3500000,Gadap Town,Karachi,3,For Sale,4,2.6,35.0,36.0
+House,14100000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,141.0,133.83
+House,5500000,Salamatpura,Lahore,3,For Sale,3,5.0,55.0,53.81
+House,20000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,200.0,212.95
+Flat,5500000,E-11,Islamabad,1,For Sale,1,3.8,55.0,54.26
+House,14000000,Harbanspura,Lahore,4,For Sale,3,8.0,140.0,135.01
+Upper Portion,8300000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,4.8,83.0,85.48
+House,13800000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,138.0,143.77
+Flat,4888000,River Garden,Islamabad,2,For Sale,2,3.3,48.88,45.37
+House,16000000,Johar Town,Lahore,5,For Sale,5,5.0,160.0,162.71
+House,5100000,Rail View Housing Society,Rawalpindi,3,For Sale,3,5.0,51.0,50.59
+Flat,6500000,Khudadad Colony,Karachi,2,For Sale,2,3.8,65.0,65.45
+House,35000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,9.6,350.0,360.87
+House,7500000,New Karachi,Karachi,5,For Sale,6,3.2,75.0,76.67
+House,20000000,Shah Faisal Town,Karachi,3,For Sale,5,3.2,200.0,193.97
+Flat,6000000,DHA Defence,Karachi,3,For Sale,2,2.0,60.0,62.63
+House,32500000,DHA Defence,Karachi,5,For Sale,5,4.0,325.0,341.76
+House,5000000,Sadiqa Abad,Rawalpindi,4,For Sale,4,2.7,50.0,52.63
+House,24400000,Scheme 33,Karachi,6,For Sale,6,9.6,244.0,237.5
+House,7200000,Daroghewala,Lahore,4,For Sale,4,5.0,72.0,74.95
+Flat,6700000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,67.0,68.27
+House,17500000,Johar Town,Lahore,6,For Sale,5,5.0,175.0,165.61
+House,11500000,Johar Town,Lahore,5,For Sale,4,5.0,115.0,108.8
+House,7800000,Bani Gala,Islamabad,4,For Sale,4,5.0,78.0,77.75
+House,11000000,Shah Khawar Town,Lahore,3,For Sale,3,5.0,110.0,109.72
+House,16000000,Faisal Town - F-18,Islamabad,6,For Sale,5,7.0,160.0,164.65
+Flat,3500000,Mehmoodabad,Karachi,2,For Sale,2,2.9,35.0,35.81
+Lower Portion,12500000,Nazimabad,Karachi,3,For Sale,3,8.6,125.0,120.82
+House,21500000,PIA Housing Scheme,Lahore,5,For Sale,5,10.0,215.0,199.76
+Flat,12500000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,7.8,125.0,115.19
+House,10000000,PWD Housing Scheme,Islamabad,3,For Sale,2,10.0,100.0,98.43
+Flat,17500000,Jamshed Road,Karachi,4,For Sale,4,8.0,175.0,174.68
+House,12300000,State Life Housing Society,Lahore,4,For Sale,3,5.0,123.0,116.33
+House,24000000,Bahria Town,Lahore,7,For Sale,5,14.0,240.0,223.51
+House,7000000,Federal B Area,Karachi,2,For Sale,5,3.2,70.0,65.64
+Flat,9500000,Nazimabad,Karachi,3,For Sale,3,5.6,95.0,97.49
+House,9500000,Allama Iqbal Town,Lahore,3,For Sale,3,5.0,95.0,91.69
+House,35000000,Gulistan-e-Jauhar,Karachi,6,For Sale,6,9.6,350.0,322.59
+Flat,6800000,Nazimabad,Karachi,2,For Sale,2,4.4,68.0,67.29
+House,2700000,Jhumra Road,Faisalabad,2,For Sale,2,3.5,27.0,25.23
+House,9000000,North Karachi,Karachi,1,For Sale,3,3.2,90.0,85.05
+House,34000000,DHA Defence,Lahore,6,For Sale,5,20.0,340.0,358.44
+House,20000000,Shehzad Town,Islamabad,5,For Sale,5,8.0,200.0,202.45
+House,12500000,Defence Road,Lahore,3,For Sale,3,6.0,125.0,119.5
+Upper Portion,3600000,Nazimabad,Karachi,2,For Sale,2,2.9,36.0,34.71
+House,10000000,Jubilee Town,Lahore,5,For Sale,4,5.0,100.0,105.83
+House,13500000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,7.0,135.0,129.99
+House,27800000,State Life Housing Society,Lahore,7,For Sale,5,20.0,278.0,274.26
+House,22500000,Eden,Lahore,6,For Sale,5,20.0,225.0,224.87
+House,15500000,CBR Town,Islamabad,7,For Sale,5,8.0,155.0,159.8
+House,7200000,Walton Road,Lahore,3,For Sale,3,2.5,72.0,72.67
+Flat,8500000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,8.9,85.0,86.94
+House,2300000,Adiala Road,Rawalpindi,1,For Sale,1,2.0,23.0,22.07
+House,22500000,Bahria Town,Lahore,5,For Sale,5,10.0,225.0,208.39
+Flat,5000000,Fazaia Housing Scheme,Karachi,3,For Sale,2,5.8,50.0,47.19
+House,16000000,North Karachi,Karachi,4,For Sale,4,4.8,160.0,171.56
+Flat,8000000,Scheme 33,Karachi,2,For Sale,2,4.8,80.0,84.08
+House,15000000,Bahria Town Karachi,Karachi,3,For Sale,3,6.1,150.0,141.97
+House,7500000,New Karachi,Karachi,6,For Sale,6,3.0,75.0,74.43
+House,33500000,Bahria Town,Lahore,7,For Sale,6,20.0,335.0,309.95
+Flat,11500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,115.0,116.74
+House,42000000,DHA Defence,Lahore,7,For Sale,5,20.0,420.0,387.53
+House,14500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,145.0,135.54
+House,13000000,Nasheman-e-Iqbal,Lahore,6,For Sale,5,10.0,130.0,123.17
+House,10000000,Paragon City,Lahore,4,For Sale,3,5.0,100.0,101.99
+House,8000000,Paradise Valley,Faisalabad,3,For Sale,6,5.0,80.0,85.28
+House,30000000,Officers Colony,Faisalabad,5,For Sale,6,19.0,300.0,308.92
+House,3700000,Green Cap Housing Society,Lahore,2,For Sale,2,2.0,37.0,35.53
+House,3000000,Lalazaar Garden,Lahore,2,For Sale,2,2.0,30.0,27.88
+House,23500000,Bahria Town,Islamabad,5,For Sale,5,10.0,235.0,219.09
+Flat,6800000,Scheme 33,Karachi,2,For Sale,2,3.8,68.0,68.67
+House,20000000,Bahria Town,Lahore,7,For Sale,5,10.0,200.0,195.89
+House,6500000,Khayaban-e-Amin,Lahore,2,For Sale,3,5.0,65.0,62.37
+Flat,14500000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,7.1,145.0,136.63
+House,40500000,DHA Defence,Lahore,6,For Sale,5,20.0,405.0,403.53
+House,8800000,North Karachi,Karachi,4,For Sale,4,3.2,88.0,88.75
+House,40000000,DHA Defence,Lahore,6,For Sale,5,20.0,400.0,392.85
+House,20500000,Bahria Town Rawalpindi,Rawalpindi,7,For Sale,5,10.0,205.0,193.34
+House,27500000,Wapda Town,Lahore,4,For Sale,3,20.0,275.0,282.24
+House,22000000,Bahria Town,Lahore,6,For Sale,5,10.0,220.0,226.54
+House,8000000,Scheme 33,Karachi,2,For Sale,1,4.8,80.0,76.4
+House,11000000,Lahore Medical Housing Society,Lahore,3,For Sale,3,5.0,110.0,111.86
+House,6600000,Canal Bank Housing Scheme,Lahore,3,For Sale,3,3.0,66.0,68.45
+House,4750000,Al-Kabir Town,Lahore,2,For Sale,2,4.2,47.5,46.0
+House,3500000,Bhara kahu,Islamabad,3,For Sale,3,5.0,35.0,37.17
+Flat,15000000,Jinnah Avenue,Karachi,3,For Sale,3,8.4,150.0,161.94
+Flat,4400000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,3.3,44.0,42.29
+House,10000000,Divine Gardens,Lahore,4,For Sale,3,5.0,100.0,97.34
+House,12200000,DHA 11 Rahbar,Lahore,3,For Sale,3,5.0,122.0,120.39
+Flat,6200000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,62.0,57.89
+House,6800000,Venus Housing Scheme,Lahore,4,For Sale,3,3.0,68.0,63.35
+House,18000000,Satellite Town,Rawalpindi,4,For Sale,4,5.0,180.0,189.15
+House,30000000,B-17,Islamabad,6,For Sale,6,20.0,300.0,290.44
+Flat,20500000,DHA Defence,Karachi,3,For Sale,3,7.1,205.0,202.68
+House,12500000,Gulshan Abad,Rawalpindi,7,For Sale,6,10.0,125.0,127.85
+House,4200000,Bhogiwal Road,Lahore,2,For Sale,3,2.0,42.0,45.24
+Flat,1850000,B-17,Islamabad,2,For Sale,1,1.8,18.5,17.1
+House,19500000,Askari,Lahore,3,For Sale,3,10.0,195.0,206.97
+House,26500000,G-9,Islamabad,4,For Sale,4,6.7,265.0,282.1
+House,23300000,Raiwind Road,Lahore,4,For Sale,4,10.0,233.0,219.46
+Flat,13000000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,4,5.8,130.0,139.53
+House,21000000,Johar Town,Lahore,6,For Sale,5,7.0,210.0,220.86
+House,31500000,Jamshed Town,Karachi,4,For Sale,4,8.0,315.0,306.97
+House,40500000,DHA Defence,Lahore,6,For Sale,5,20.0,405.0,392.06
+House,13000000,Bahria Town Karachi,Karachi,3,For Sale,3,5.0,130.0,124.97
+House,39500000,Valencia Housing Society,Lahore,6,For Sale,5,20.0,395.0,408.48
+Flat,9700000,Bahria Town Rawalpindi,Rawalpindi,2,For Sale,2,5.8,97.0,96.28
+Flat,7000000,G-15,Islamabad,2,For Sale,2,38.0,70.0,69.98
+Flat,6700000,Bahria Town Karachi,Karachi,2,For Sale,2,5.1,67.0,65.74
+House,38000000,Gulistan-e-Jauhar,Karachi,7,For Sale,6,9.6,380.0,400.89
+House,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,140.0,150.08
+Flat,5500000,Federal B Area,Karachi,3,For Sale,3,4.0,55.0,51.66
+House,15500000,Bahria Town,Lahore,4,For Sale,4,10.0,155.0,155.93
+Flat,4340000,Bahria Town,Lahore,1,For Sale,1,2.1,43.4,46.52
+Flat,8000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,6.2,80.0,84.39
+House,26000000,Samanabad,Lahore,5,For Sale,5,12.0,260.0,242.46
+House,33500000,DHA Defence,Lahore,4,For Sale,4,20.0,335.0,322.44
+House,2200000,Harbanspura,Lahore,2,For Sale,2,2.0,22.0,22.31
+House,12000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,120.0,127.88
+House,34500000,Gulistan-e-Jauhar,Karachi,5,For Sale,5,18.8,345.0,343.72
+Flat,3500000,Bahria Town Rawalpindi,Rawalpindi,1,For Sale,1,3.2,35.0,36.13
+House,40000000,Faisal Town,Lahore,6,For Sale,5,20.0,400.0,430.66
+House,32500000,DHA Defence,Karachi,4,For Sale,4,4.0,325.0,307.77
+House,18500000,G-15,Islamabad,4,For Sale,4,8.0,185.0,196.45
+House,2650000,Usman Town,Faisalabad,2,For Sale,3,2.0,26.5,28.34
+House,12000000,Bahria Town,Lahore,4,For Sale,3,5.0,120.0,116.27
+Flat,6300000,Defence Road,Lahore,2,For Sale,2,3.7,63.0,61.45
+House,8500000,Adiala Road,Rawalpindi,5,For Sale,5,6.0,85.0,85.57
+House,8800000,Gadap Town,Karachi,2,For Sale,2,4.8,88.0,81.1
+Flat,4000000,Liaquatabad,Karachi,2,For Sale,2,3.4,40.0,39.13
+Flat,42500000,Bath Island,Karachi,3,For Sale,3,10.2,425.0,446.21
+House,10500000,Paragon City,Lahore,4,For Sale,3,5.0,105.0,110.48
+House,8000000,Canal Fort II,Lahore,4,For Sale,3,5.0,80.0,77.99
+Flat,6100000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,61.0,61.98
+House,9000000,Allama Iqbal Town,Lahore,3,For Sale,3,5.0,90.0,92.79
+Flat,14500000,North Nazimabad,Karachi,3,For Sale,3,6.2,145.0,135.29
+House,16500000,Bahria Town,Lahore,7,For Sale,5,10.0,165.0,174.3
+Flat,9000000,DHA Defence,Karachi,3,For Sale,3,6.0,90.0,94.04
+House,23500000,DHA Defence,Lahore,5,For Sale,4,10.0,235.0,241.46
+House,36500000,DHA Defence,Karachi,5,For Sale,4,4.0,365.0,339.25
+House,22500000,Wapda City,Faisalabad,4,For Sale,3,20.0,225.0,227.79
+House,40000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,6,20.0,400.0,419.23
+House,7500000,Al Rehman Garden,Lahore,3,For Sale,3,4.0,75.0,79.11
+House,32500000,Johar Town,Lahore,6,For Sale,5,20.0,325.0,336.65
+House,10500000,Ghauri Town,Islamabad,6,For Sale,6,5.0,105.0,96.77
+House,2200000,Shahdara,Lahore,2,For Sale,2,2.0,22.0,21.19
+House,14000000,Muslim Town,Lahore,4,For Sale,4,4.5,140.0,147.98
+House,17000000,Gulistan-e-Jauhar,Karachi,4,For Sale,4,4.8,170.0,174.33
+House,15000000,Korangi,Karachi,3,For Sale,4,5.1,150.0,148.99
+Flat,24000000,Cantt,Karachi,3,For Sale,3,10.0,240.0,245.96
+House,18500000,Architects Engineers Housing Society,Lahore,5,For Sale,5,10.0,185.0,182.57
+Flat,8000000,DHA Defence,Karachi,2,For Sale,2,4.9,80.0,81.82
+Flat,7500000,North Nazimabad,Karachi,2,For Sale,2,4.4,75.0,74.76
+Flat,10000000,Bahria Town Rawalpindi,Rawalpindi,3,For Sale,3,7.1,100.0,102.18
+Flat,8500000,Jamshed Road,Karachi,3,For Sale,3,6.0,85.0,88.28
+House,17500000,Divine Gardens,Lahore,5,For Sale,4,10.0,175.0,187.33
+House,24000000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,4,4.8,240.0,238.41
+House,24500000,Johar Town,Lahore,6,For Sale,5,10.0,245.0,251.17
+House,37500000,University Road,Karachi,5,For Sale,5,16.0,375.0,385.66
+House,18500000,Rehmanpura (Ferozpur Road),Lahore,6,For Sale,6,5.0,185.0,184.63
+House,8000000,Allama Iqbal Town,Lahore,3,For Sale,4,3.0,80.0,82.81
+House,18000000,Islamia Park,Lahore,7,For Sale,5,11.0,180.0,193.0
+Flat,29500000,Cantt,Karachi,3,For Sale,3,10.0,295.0,295.9
+House,20500000,Bahria Town Karachi,Karachi,4,For Sale,3,8.0,205.0,216.41
+Flat,4300000,North Karachi,Karachi,2,For Sale,2,3.3,43.0,43.64
+House,22500000,DHA Defence,Lahore,4,For Sale,4,10.0,225.0,226.25
+Flat,7000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,4.9,70.0,69.99
+House,15000000,Federal B Area,Karachi,3,For Sale,3,4.8,150.0,140.04
+House,18500000,DHA Defence,Lahore,5,For Sale,4,5.0,185.0,173.33
+Flat,7500000,North Nazimabad,Karachi,3,For Sale,3,4.9,75.0,80.05
+House,5300000,Al Rehman Garden,Lahore,3,For Sale,3,3.0,53.0,55.34
+House,4800000,Kamahan Road,Lahore,2,For Sale,2,4.0,48.0,49.73
+House,6200000,Ghauri Town,Islamabad,3,For Sale,2,4.0,62.0,64.42
+House,11000000,Westridge,Rawalpindi,5,For Sale,4,5.0,110.0,112.08
+House,13500000,Revenue Society,Lahore,4,For Sale,3,5.0,135.0,139.47
+House,15000000,G-13,Islamabad,5,For Sale,4,4.0,150.0,142.79
+House,20000000,Allama Iqbal Town,Lahore,4,For Sale,4,10.0,200.0,215.3
+House,22500000,Korangi,Karachi,4,For Sale,4,6.4,225.0,239.89
+House,5000000,Elite Town,Lahore,3,For Sale,3,5.0,50.0,51.96
+House,30000000,Scheme 33,Karachi,4,For Sale,4,16.0,300.0,321.33
+House,20000000,Garden Town,Lahore,4,For Sale,4,10.0,200.0,196.62
+House,17000000,BOR - Board of Revenue Housing Society,Lahore,3,For Sale,2,10.0,170.0,177.23
+House,6000000,Adiala Road,Rawalpindi,3,For Sale,2,5.0,60.0,56.45
+House,13000000,Emaar Canyon Views,Islamabad,4,For Sale,3,12.0,130.0,137.75
+House,16000000,Main Canal Bank Road,Lahore,7,For Sale,6,10.0,160.0,155.06
+House,7000000,Harbanspura,Lahore,4,For Sale,3,3.0,70.0,71.96
+House,8200000,Al Hafeez Gardens,Lahore,3,For Sale,4,4.0,82.0,82.26
+House,6500000,Sangar Town,Rawalpindi,3,For Sale,3,5.0,65.0,60.39
+House,16600000,I-14,Islamabad,5,For Sale,4,6.7,166.0,156.65
+House,2300000,Shahdara,Lahore,3,For Sale,2,3.0,23.0,21.35
+House,12300000,Iqbal Park,Lahore,4,For Sale,3,6.0,123.0,132.08
+House,13500000,Khayaban Colony,Faisalabad,4,For Sale,5,10.0,135.0,138.17
+Flat,15000000,North Nazimabad,Karachi,3,For Sale,3,7.1,150.0,147.15
+Lower Portion,6000000,Federal B Area,Karachi,3,For Sale,3,4.8,60.0,62.77
+Flat,9500000,North Nazimabad,Karachi,3,For Sale,3,5.3,95.0,95.99
+Flat,2772000,Bahria Town,Lahore,1,For Sale,1,1.1,27.72,27.41
+Flat,5000000,Liaquatabad,Karachi,2,For Sale,2,4.0,50.0,46.58
+Flat,15000000,DHA Defence,Karachi,3,For Sale,3,4.9,150.0,145.92
+Upper Portion,2500000,Federal B Area,Karachi,2,For Sale,2,3.3,25.0,25.74
+House,22000000,Ichhra,Lahore,6,For Sale,6,10.0,220.0,224.36
+House,6800000,Lalazaar Garden,Lahore,4,For Sale,3,3.5,68.0,68.64
+House,42500000,DHA Defence,Lahore,5,For Sale,5,20.0,425.0,417.14
+House,29000000,DHA Defence,Lahore,5,For Sale,4,10.0,290.0,310.56
+House,7500000,Pak Arab Housing Society,Lahore,3,For Sale,3,3.0,75.0,75.94
+House,3500000,Ghauri Town,Islamabad,2,For Sale,3,5.0,35.0,35.97
+House,3250000,Green Cap Housing Society,Lahore,3,For Sale,3,2.0,32.5,30.8
+Flat,13000000,DHA Defence,Karachi,2,For Sale,2,4.2,130.0,133.36
+Flat,10500000,G-10,Islamabad,1,For Sale,2,4.7,105.0,106.71
+House,22000000,Faisal Town,Lahore,5,For Sale,4,10.0,220.0,237.14
+Upper Portion,7500000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.9,75.0,75.53
+House,37000000,Chaklala Scheme,Rawalpindi,5,For Sale,5,22.0,370.0,356.33
+House,12000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,120.0,123.54
+House,10500000,Soan Garden,Islamabad,6,For Sale,4,6.7,105.0,105.73
+House,39000000,Bahria Town,Lahore,7,For Sale,5,20.0,390.0,396.37
+House,15000000,CBR Town,Islamabad,6,For Sale,5,7.0,150.0,153.43
+House,14500000,Johar Town,Lahore,4,For Sale,4,6.0,145.0,153.13
+House,2200000,Shahdara,Lahore,2,For Sale,2,2.0,22.0,21.71
+Flat,3500000,Mehmoodabad,Karachi,3,For Sale,3,3.2,35.0,35.35
+House,10000000,Ali View Park,Lahore,5,For Sale,4,6.4,100.0,98.04
+Flat,7000000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.0,70.0,70.37
+House,17500000,Bahria Town,Lahore,5,For Sale,4,10.0,175.0,187.58
+House,10000000,Bahria Town Rawalpindi,Rawalpindi,3,For Sale,3,5.0,100.0,105.48
+House,11500000,Paragon City,Lahore,4,For Sale,3,5.0,115.0,110.84
+House,4850000,Green Cap Housing Society,Lahore,2,For Sale,3,4.0,48.5,45.93
+Flat,5500000,Malir,Karachi,3,For Sale,3,40.0,55.0,58.07
+House,6500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,65.0,67.15
+Flat,4500000,Abul Hassan Isphani Road,Karachi,3,For Sale,3,5.3,45.0,47.22
+House,15000000,Gulistan Colony No 2,Faisalabad,5,For Sale,5,7.0,150.0,153.24
+House,13500000,Malir,Karachi,6,For Sale,6,4.7,135.0,127.47
+House,6000000,Lalazaar Garden,Lahore,3,For Sale,3,3.0,60.0,58.38
+House,5200000,Sheraz Town,Lahore,4,For Sale,5,5.0,52.0,49.96
+House,13000000,Pakistan Town,Islamabad,5,For Sale,4,6.0,130.0,122.84
+Flat,8200000,North Nazimabad,Karachi,3,For Sale,3,5.3,82.0,78.58
+House,15000000,Marghzar Officers Colony,Lahore,4,For Sale,4,10.0,150.0,140.22
+House,10500000,Bahria Town Karachi,Karachi,4,For Sale,3,8.0,105.0,103.77
+House,14500000,Pak Arab Housing Society,Lahore,6,For Sale,5,5.0,145.0,135.08
+House,27000000,Bahria Town,Islamabad,6,For Sale,5,11.0,270.0,276.94
+House,9700000,North Karachi,Karachi,5,For Sale,4,4.8,97.0,100.96
+Flat,3000000,FECHS,Islamabad,2,For Sale,2,2.7,30.0,30.56
+Flat,24000000,Defence View Society,Karachi,3,For Sale,3,7.8,240.0,234.66
+Flat,15000000,Hill Park,Karachi,3,For Sale,3,6.4,150.0,151.35
+House,22500000,Bahria Town,Lahore,5,For Sale,5,10.0,225.0,217.75
+Flat,3500000,Wafaqi Colony,Lahore,2,For Sale,2,3.1,35.0,36.86
+House,22500000,State Life Housing Society,Lahore,5,For Sale,4,10.0,225.0,239.81
+House,11500000,Soan Garden,Islamabad,5,For Sale,4,8.0,115.0,115.13
+House,21500000,Askari 14,Rawalpindi,5,For Sale,5,10.0,215.0,214.73
+House,38000000,DHA Defence,Lahore,6,For Sale,5,20.0,380.0,397.04
+Flat,25500000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,4,9.3,255.0,273.25
+House,35000000,Baloch Colony,Karachi,2,For Sale,3,9.6,350.0,367.83
+Flat,12000000,Scheme 33,Karachi,3,For Sale,3,8.2,120.0,127.13
+House,11500000,Misryal Road,Rawalpindi,4,For Sale,4,9.0,115.0,124.11
+Flat,5500000,H-13,Islamabad,2,For Sale,2,4.9,55.0,53.51
+Flat,25000000,DHA Defence,Karachi,4,For Sale,4,8.0,250.0,265.76
+House,42500000,Sui Gas Housing Society,Lahore,6,For Sale,5,20.0,425.0,453.14
+House,7000000,DHA Defence,Islamabad,4,For Sale,3,8.0,70.0,65.27
+House,10800000,Bahria Town,Lahore,4,For Sale,3,5.3,108.0,109.79
+Flat,25000000,Shaheed Millat Road,Karachi,3,For Sale,3,8.0,250.0,269.96
+House,27000000,Punjab Govt Employees Society,Lahore,5,For Sale,5,14.0,270.0,289.24
+Flat,3800000,Garden West,Karachi,2,For Sale,2,3.1,38.0,37.95
+House,16000000,Bahria Town,Lahore,5,For Sale,5,10.0,160.0,171.62
+House,14000000,Bahria Town,Islamabad,4,For Sale,3,5.0,140.0,139.51
+House,3500000,Shahdara,Lahore,2,For Sale,2,2.6,35.0,35.75
+House,11500000,DHA 11 Rahbar,Lahore,3,For Sale,3,5.0,115.0,108.53
+House,16000000,Gulshan-e-Iqbal Town,Karachi,5,For Sale,4,4.8,160.0,168.31
+Flat,3548000,Gulberg,Islamabad,1,For Sale,1,2.1,35.48,33.09
+House,18500000,DHA Defence,Islamabad,5,For Sale,3,11.0,185.0,180.7
+House,16500000,New Lalazar,Rawalpindi,4,For Sale,4,10.0,165.0,178.12
+House,7200000,Defence Road,Rawalpindi,4,For Sale,3,6.0,72.0,69.94
+House,10500000,Bahria Town,Lahore,4,For Sale,3,5.0,105.0,100.81
+House,26500000,G-13,Islamabad,6,For Sale,5,8.0,265.0,257.98
+House,8500000,Bahria Town Karachi,Karachi,3,For Sale,3,9.4,85.0,89.73
+House,16500000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,10.0,165.0,162.82
+House,20000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,200.0,214.1
+House,7000000,Lahore Garden Housing Scheme,Lahore,5,For Sale,5,5.0,70.0,71.45
+Upper Portion,11000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,7.4,110.0,108.61
+House,33500000,DHA Defence,Lahore,4,For Sale,4,20.0,335.0,332.74
+House,13000000,Model Town,Lahore,5,For Sale,4,7.0,130.0,138.76
+House,2900000,Gulshan-e-Ravi,Lahore,2,For Sale,2,1.2,29.0,28.39
+Flat,9600000,F-10,Islamabad,1,For Sale,1,2.9,96.0,89.88
+House,13500000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,5,7.0,135.0,130.59
+House,38500000,DHA Defence,Lahore,6,For Sale,5,20.0,385.0,365.8
+House,21000000,D-12,Islamabad,5,For Sale,5,10.0,210.0,208.49
+Flat,4500000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,45.0,46.95
+House,11200000,State Life Housing Society,Lahore,4,For Sale,3,5.0,112.0,111.91
+House,7500000,Bin Qasim Town,Karachi,4,For Sale,4,4.8,75.0,77.22
+House,14000000,DHA Defence,Lahore,3,For Sale,3,5.8,140.0,130.27
+House,3600000,Bahar Colony,Rawalpindi,2,For Sale,2,4.0,36.0,35.66
+House,14500000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,5,7.0,145.0,144.83
+House,10000000,Bahria Town,Lahore,4,For Sale,3,5.0,100.0,104.85
+House,4200000,Daroghewala,Lahore,2,For Sale,1,3.0,42.0,42.33
+House,6800000,North Karachi,Karachi,2,For Sale,3,4.0,68.0,70.29
+House,33500000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,4,6.4,335.0,338.47
+House,21500000,G-10,Islamabad,3,For Sale,3,6.7,215.0,221.27
+House,11500000,I-10,Islamabad,4,For Sale,4,4.0,115.0,114.18
+House,3000000,Lahore - Sheikhupura - Faisalabad Road,Faisalabad,2,For Sale,3,3.0,30.0,31.54
+Flat,6500000,E-11,Islamabad,3,For Sale,3,6.9,65.0,67.53
+Flat,4500000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,2.9,45.0,44.99
+House,35000000,Bahria Town,Lahore,5,For Sale,5,20.0,350.0,322.91
+House,28500000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,4,18.0,285.0,276.2
+Flat,11500000,Bahria Town Karachi,Karachi,3,For Sale,3,10.0,115.0,121.35
+Flat,12500000,DHA Defence,Karachi,2,For Sale,2,4.2,125.0,116.09
+House,34500000,Al Noor Town,Lahore,4,For Sale,6,19.0,345.0,346.42
+House,14500000,Sabzazar Scheme,Lahore,4,For Sale,3,6.0,145.0,147.83
+House,42500000,Township,Lahore,5,For Sale,6,26.0,425.0,410.85
+House,14000000,Scheme 33,Karachi,4,For Sale,5,4.8,140.0,132.57
+House,4500000,DHA Defence,Lahore,7,For Sale,6,20.0,45.0,43.21
+Flat,24000000,Cantt,Karachi,4,For Sale,3,10.0,240.0,236.73
+Flat,6000000,Malir,Karachi,2,For Sale,2,4.0,60.0,59.06
+House,9500000,Sangar Town,Rawalpindi,6,For Sale,4,5.3,95.0,95.81
+House,19000000,Garden Town,Lahore,4,For Sale,4,7.0,190.0,202.2
+Flat,7000000,North Karachi,Karachi,2,For Sale,2,4.4,70.0,73.04
+Flat,5500000,Azam Town,Karachi,2,For Sale,2,4.8,55.0,51.82
+Flat,20000000,F-10,Islamabad,3,For Sale,3,9.3,200.0,207.41
+Flat,13500000,Bahria Town Karachi,Karachi,3,For Sale,3,10.0,135.0,125.79
+Flat,4000000,DHA Defence,Islamabad,2,For Sale,2,5.1,40.0,40.57
+House,14500000,Gulshan-e-Ravi,Lahore,3,For Sale,4,5.0,145.0,147.6
+House,8600000,Eden,Lahore,2,For Sale,3,5.0,86.0,89.14
+House,26000000,Jinnah Avenue,Karachi,4,For Sale,4,4.8,260.0,260.75
+House,10000000,Defence Road,Rawalpindi,3,For Sale,4,10.0,100.0,92.43
+House,27500000,Faisal Town,Lahore,6,For Sale,5,10.0,275.0,285.8
+House,8000000,Korangi,Karachi,4,For Sale,4,3.2,80.0,85.11
+House,7000000,Elite Town,Lahore,5,For Sale,4,5.0,70.0,71.38
+House,22000000,Cantt,Lahore,6,For Sale,6,10.0,220.0,206.57
+Flat,9000000,DHA Defence,Karachi,2,For Sale,2,4.7,90.0,88.58
+Flat,2800000,Korangi,Karachi,1,For Sale,2,3.6,28.0,26.46
+House,7500000,Dream Avenue Lahore,Lahore,3,For Sale,3,4.0,75.0,69.46
+Flat,2800000,Federal B Area,Karachi,2,For Sale,2,3.1,28.0,26.82
+Flat,12500000,North Nazimabad,Karachi,2,For Sale,2,4.9,125.0,132.58
+House,30000000,Izmir Town,Lahore,6,For Sale,6,20.0,300.0,321.22
+House,7800000,Adiala Road,Rawalpindi,4,For Sale,3,7.0,78.0,74.79
+House,34000000,Punjab Govt Employees Society,Lahore,6,For Sale,6,20.0,340.0,332.92
+House,8000000,C-18,Islamabad,4,For Sale,4,5.6,80.0,83.26
+Flat,4000000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,4.4,40.0,37.85
+Flat,2000000,Allama Iqbal Town,Lahore,1,For Sale,1,1.8,20.0,20.46
+Flat,2400000,Bahria Town Rawalpindi,Rawalpindi,1,For Sale,2,5.0,24.0,22.13
+House,30000000,Korangi,Karachi,7,For Sale,5,9.6,300.0,287.12
+House,9500000,Military Accounts Housing Society,Lahore,3,For Sale,3,4.0,95.0,95.54
+House,7800000,Bani Gala,Islamabad,4,For Sale,4,5.0,78.0,79.85
+House,9000000,Gadap Town,Karachi,3,For Sale,2,4.8,90.0,92.79
+Flat,8300000,DHA Defence,Karachi,2,For Sale,3,5.3,83.0,82.59
+House,7000000,Clifton Colony,Lahore,4,For Sale,4,2.5,70.0,74.57
+House,11500000,Swan Garden,Islamabad,5,For Sale,4,6.0,115.0,111.32
+House,2700000,Saggian Wala Bypass Road,Lahore,1,For Sale,1,3.0,27.0,26.57
+House,18600000,North Karachi,Karachi,4,For Sale,4,4.8,186.0,189.26
+Flat,13900000,Bahria Town Karachi,Karachi,3,For Sale,3,10.0,139.0,149.19
+House,9500000,Defence Road,Rawalpindi,4,For Sale,3,5.0,95.0,88.61
+House,17500000,Allama Iqbal Town,Lahore,4,For Sale,4,7.5,175.0,187.14
+Upper Portion,4500000,Nazimabad,Karachi,2,For Sale,2,4.0,45.0,47.23
+Flat,16000000,Clifton,Karachi,3,For Sale,3,7.1,160.0,159.67
+House,21000000,Beacon House Society,Lahore,5,For Sale,5,16.0,210.0,226.61
+House,13000000,B-17,Islamabad,7,For Sale,5,8.0,130.0,139.55
+House,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,140.0,138.42
+House,24000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,10.0,240.0,220.9
+House,7200000,Bahria Town,Lahore,3,For Sale,2,5.0,72.0,66.45
+House,11500000,Harbanspura,Lahore,3,For Sale,3,5.0,115.0,110.14
+Upper Portion,6500000,Nazimabad,Karachi,3,For Sale,3,4.5,65.0,66.7
+Flat,6000000,Garden West,Karachi,2,For Sale,3,4.4,60.0,55.26
+Upper Portion,8000000,Kamran Chowrangi,Karachi,3,For Sale,3,8.0,80.0,79.68
+House,12000000,Bahria Town Karachi,Karachi,3,For Sale,3,5.0,120.0,120.28
+Upper Portion,12000000,North Nazimabad,Karachi,3,For Sale,3,9.6,120.0,126.69
+House,7500000,Korangi,Karachi,1,For Sale,2,9.6,75.0,76.7
+Flat,13500000,Bahria Town Karachi,Karachi,3,For Sale,3,10.0,135.0,125.8
+House,17500000,Chah Miran,Lahore,2,For Sale,6,7.0,175.0,174.32
+House,42500000,DHA Defence,Lahore,5,For Sale,4,20.0,425.0,445.46
+House,4800000,Defence Road,Rawalpindi,2,For Sale,2,4.0,48.0,45.02
+House,15500000,Military Accounts Housing Society,Lahore,5,For Sale,5,8.0,155.0,150.15
+Flat,11500000,DHA Defence,Karachi,2,For Sale,2,4.2,115.0,117.51
+House,35000000,Johar Town,Lahore,6,For Sale,6,20.0,350.0,348.93
+House,9000000,College Road,Lahore,3,For Sale,3,5.0,90.0,95.09
+Upper Portion,6800000,North Karachi,Karachi,3,For Sale,3,6.2,68.0,65.83
+Lower Portion,13000000,Shah Faisal Town,Karachi,3,For Sale,3,8.0,130.0,124.09
+Flat,7200000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,72.0,67.89
+Flat,12000000,North Nazimabad,Karachi,3,For Sale,3,10.0,120.0,122.87
+House,31500000,DHA Defence,Lahore,6,For Sale,5,20.0,315.0,295.04
+House,14800000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,148.0,157.34
+Flat,5300000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,3.3,53.0,55.0
+Flat,16500000,Askari,Lahore,4,For Sale,3,10.0,165.0,172.28
+House,17000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,170.0,173.48
+House,13500000,Soan Garden,Islamabad,6,For Sale,4,6.0,135.0,138.13
+House,3600000,Taramrri,Islamabad,3,For Sale,3,2.5,36.0,37.61
+House,27500000,Valencia Housing Society,Lahore,6,For Sale,5,16.0,275.0,268.16
+Flat,2000000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,2.9,20.0,21.1
+House,20000000,DHA Defence,Lahore,4,For Sale,4,10.0,200.0,198.12
+House,8500000,Bahria Town Rawalpindi,Rawalpindi,3,For Sale,3,5.0,85.0,81.28
+House,17500000,Peoples Colony No 1,Faisalabad,4,For Sale,4,6.5,175.0,181.62
+Flat,18000000,Askari,Lahore,3,For Sale,3,10.0,180.0,174.57
+Flat,8500000,DHA Defence,Karachi,2,For Sale,2,4.4,85.0,85.54
+House,38500000,DHA Defence,Lahore,6,For Sale,5,20.0,385.0,365.4
+Flat,8500000,G-8,Islamabad,3,For Sale,3,5.3,85.0,84.06
+House,15500000,Scheme 33,Karachi,4,For Sale,4,4.8,155.0,153.21
+Flat,7000000,E-11,Islamabad,2,For Sale,2,4.7,70.0,75.31
+House,24000000,Central Park Housing Scheme,Lahore,7,For Sale,6,20.0,240.0,235.79
+Upper Portion,8500000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,6.0,85.0,89.71
+House,35000000,DHA Defence,Lahore,6,For Sale,6,20.0,350.0,329.73
+House,14500000,DHA Defence,Lahore,3,For Sale,3,6.0,145.0,134.86
+Lower Portion,3500000,Federal B Area,Karachi,2,For Sale,2,2.4,35.0,36.0
+House,5000000,Gadap Town,Karachi,2,For Sale,2,3.4,50.0,53.81
+House,10200000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,102.0,96.17
+Flat,8000000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.0,80.0,83.8
+Flat,4000000,FECHS,Islamabad,2,For Sale,2,4.4,40.0,40.68
+House,9500000,Formanites Housing Scheme,Lahore,3,For Sale,3,5.0,95.0,101.13
+House,9000000,Samanabad,Lahore,3,For Sale,3,3.0,90.0,85.62
+House,41000000,DHA Defence,Lahore,6,For Sale,5,20.0,410.0,414.08
+Flat,2500000,H-13,Islamabad,2,For Sale,2,2.4,25.0,23.54
+House,10500000,Bismillah Housing Scheme,Lahore,4,For Sale,4,6.0,105.0,111.95
+House,2800000,Tajpura,Lahore,2,For Sale,3,2.0,28.0,28.56
+House,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,140.0,140.01
+House,5200000,Aashiana Road,Lahore,4,For Sale,3,3.5,52.0,53.41
+House,13000000,Allama Iqbal Town,Lahore,4,For Sale,4,5.0,130.0,127.1
+House,3800000,Adiala Road,Rawalpindi,2,For Sale,2,4.0,38.0,40.16
+House,17000000,Bahria Town,Lahore,6,For Sale,4,10.0,170.0,157.97
+Flat,14500000,Bahria Town Karachi,Karachi,4,For Sale,4,13.1,145.0,149.01
+Flat,5200000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,52.0,53.27
+House,8500000,Lalazaar Garden,Lahore,3,For Sale,3,3.0,85.0,82.67
+House,21000000,DHA Defence,Lahore,4,For Sale,3,7.0,210.0,220.9
+House,16000000,Satiana Road,Faisalabad,4,For Sale,6,10.0,160.0,159.79
+House,30000000,North Nazimabad,Karachi,6,For Sale,6,9.3,300.0,314.42
+House,11500000,Main Canal Bank Road,Lahore,3,For Sale,3,5.0,115.0,110.14
+House,37500000,Revenue Society,Lahore,6,For Sale,5,18.0,375.0,401.74
+House,24000000,Gulshan-e-Ravi,Lahore,4,For Sale,4,7.0,240.0,248.52
+Flat,40000000,Cantt,Karachi,4,For Sale,4,13.2,400.0,419.7
+House,12500000,Bahria Town,Lahore,5,For Sale,5,8.0,125.0,134.83
+House,12000000,Gulistan-e-Jauhar,Karachi,4,For Sale,4,2.4,120.0,123.05
+Flat,1790000,Nadeem Shaheed Road,Lahore,1,For Sale,1,1.0,17.9,16.55
+House,14200000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,142.0,142.62
+House,39000000,DHA Defence,Lahore,5,For Sale,4,10.0,390.0,416.38
+Flat,8500000,E-11,Islamabad,2,For Sale,2,6.0,85.0,78.92
+House,17000000,Johar Town,Lahore,5,For Sale,5,5.0,170.0,166.65
+House,2800000,Raiwind Road,Lahore,2,For Sale,2,2.5,28.0,30.17
+House,12500000,Gulberg,Islamabad,4,For Sale,4,7.0,125.0,132.07
+House,6000000,Atari Saroba,Lahore,3,For Sale,3,3.0,60.0,62.25
+House,13500000,G-13,Islamabad,5,For Sale,4,4.0,135.0,142.23
+House,35000000,DHA Defence,Lahore,6,For Sale,5,20.0,350.0,363.97
+House,25000000,Muslim Town,Rawalpindi,5,For Sale,5,10.9,250.0,248.57
+House,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,140.0,147.68
+House,17800000,Malir,Karachi,6,For Sale,5,5.8,178.0,171.84
+Flat,4500000,Bahria Town Karachi,Karachi,1,For Sale,1,2.1,45.0,43.86
+Flat,3100000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,2.2,31.0,29.36
+House,10000000,Canal Garden,Lahore,5,For Sale,4,5.0,100.0,107.1
+Flat,7200000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,4.7,72.0,67.02
+House,28000000,DHA Defence,Lahore,5,For Sale,4,10.0,280.0,278.55
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,5,7.0,150.0,157.04
+Flat,4000000,Manzoor Colony,Karachi,3,For Sale,3,3.6,40.0,37.61
+House,29000000,DHA Defence,Lahore,5,For Sale,4,10.0,290.0,279.28
+House,7500000,Township,Lahore,5,For Sale,5,5.0,75.0,69.31
+House,40000000,DHA Defence,Lahore,6,For Sale,5,20.0,400.0,382.48
+House,7000000,Iqbal Park,Lahore,2,For Sale,2,2.0,70.0,64.48
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,3,For Sale,3,5.0,105.0,100.31
+Flat,5500000,Mehmoodabad,Karachi,3,For Sale,3,4.0,55.0,53.2
+House,17000000,Scheme 33,Karachi,6,For Sale,6,4.8,170.0,158.17
+House,14500000,Bahria Town,Lahore,6,For Sale,4,8.0,145.0,139.27
+House,5000000,Multan Road,Lahore,4,For Sale,4,3.0,50.0,47.99
+House,10700000,Bahria Town Karachi,Karachi,4,For Sale,4,14.0,107.0,109.95
+House,12500000,Bahria Town,Lahore,3,For Sale,3,5.0,125.0,126.13
+House,8500000,Al Rehman Garden,Lahore,4,For Sale,4,5.0,85.0,89.64
+Flat,14000000,Bahria Town Karachi,Karachi,3,For Sale,3,9.6,140.0,147.92
+House,12000000,Media Town,Rawalpindi,3,For Sale,3,5.0,120.0,123.53
+House,39500000,Bahria Town,Islamabad,7,For Sale,6,32.0,395.0,413.95
+Flat,6200000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,62.0,58.49
+House,20000000,Gulistan-e-Jauhar,Karachi,4,For Sale,4,8.0,200.0,205.9
+House,15100000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,151.0,149.89
+House,4100000,Jhangi Syedan,Islamabad,3,For Sale,2,5.0,41.0,41.28
+Flat,1800000,Johar Town,Lahore,1,For Sale,1,1.2,18.0,18.42
+House,24500000,DHA Defence,Lahore,5,For Sale,4,10.0,245.0,248.72
+House,15000000,Malir,Karachi,6,For Sale,6,6.8,150.0,142.13
+House,25000000,North Karachi,Karachi,6,For Sale,6,4.8,250.0,247.85
+House,9000000,E-16,Islamabad,5,For Sale,5,7.0,90.0,84.11
+Flat,5200000,North Nazimabad,Karachi,2,For Sale,2,4.9,52.0,50.07
+House,11000000,Mughalpura,Lahore,4,For Sale,4,5.0,110.0,115.02
+Flat,15500000,Askari,Lahore,3,For Sale,3,10.0,155.0,165.56
+House,35000000,Gulberg,Lahore,5,For Sale,4,14.0,350.0,376.99
+House,29000000,DHA Defence,Lahore,4,For Sale,4,10.0,290.0,279.73
+House,27500000,DHA Defence,Islamabad,6,For Sale,5,12.0,275.0,292.89
+House,22500000,Bahria Town,Lahore,5,For Sale,5,10.0,225.0,216.86
+House,22500000,Sabzazar Scheme,Lahore,5,For Sale,5,10.0,225.0,230.44
+House,12500000,Samanabad,Lahore,4,For Sale,4,7.0,125.0,119.66
+House,22000000,North Karachi,Karachi,6,For Sale,6,4.8,220.0,233.55
+Flat,5600000,Bahria Town,Islamabad,1,For Sale,1,4.4,56.0,52.44
+House,17500000,Bahria Town,Lahore,5,For Sale,5,10.0,175.0,163.66
+Lower Portion,11500000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,6.4,115.0,114.51
+House,12500000,Bahria Town Karachi,Karachi,3,For Sale,3,5.0,125.0,123.09
+House,30000000,Askari,Lahore,3,For Sale,3,12.0,300.0,277.58
+House,7000000,Bahria Town,Lahore,2,For Sale,2,5.0,70.0,67.57
+House,19000000,Bahria Orchard,Lahore,4,For Sale,4,20.0,190.0,175.63
+House,16000000,G-13,Islamabad,5,For Sale,4,4.0,160.0,163.03
+House,3500000,Shakrial,Rawalpindi,2,For Sale,4,2.0,35.0,34.22
+House,17500000,Bahria Town,Lahore,5,For Sale,4,8.0,175.0,173.47
+House,30000000,Allama Iqbal Town,Lahore,5,For Sale,5,10.0,300.0,313.54
+House,6100000,Bahria Town Rawalpindi,Rawalpindi,2,For Sale,2,5.0,61.0,56.66
+House,20100000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,201.0,207.2
+House,18500000,G-15,Islamabad,6,For Sale,6,8.0,185.0,170.39
+Lower Portion,12500000,Jamshed Town,Karachi,3,For Sale,3,9.6,125.0,125.3
+House,15000000,IJP Road,Islamabad,7,For Sale,6,5.3,150.0,146.07
+Flat,4000000,Scheme 33,Karachi,2,For Sale,2,4.7,40.0,37.34
+House,29000000,Lalazar,Rawalpindi,6,For Sale,2,26.0,290.0,306.44
+House,9000000,Malir,Karachi,4,For Sale,6,4.8,90.0,90.56
+House,23000000,Pak Arab Housing Society,Lahore,5,For Sale,5,10.0,230.0,217.84
+House,23000000,Chauburji Chowk,Lahore,4,For Sale,6,9.0,230.0,234.59
+House,12500000,Canal Garden,Lahore,3,For Sale,2,10.0,125.0,125.37
+Flat,4900000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,49.0,46.09
+House,6000000,Al Rehman Garden,Lahore,3,For Sale,3,3.0,60.0,60.55
+Flat,7000000,G-11,Islamabad,2,For Sale,2,4.0,70.0,70.11
+Flat,15000000,North Nazimabad,Karachi,3,For Sale,3,6.4,150.0,148.26
+House,12500000,Bahria Town,Lahore,4,For Sale,3,5.0,125.0,132.01
+Flat,5500000,Bahria Town,Islamabad,2,For Sale,2,4.9,55.0,57.29
+House,11500000,State Life Housing Society,Lahore,4,For Sale,3,5.0,115.0,118.04
+House,12000000,Range Road,Rawalpindi,4,For Sale,4,4.4,120.0,127.65
+House,37500000,Gulberg,Lahore,4,For Sale,4,14.0,375.0,360.17
+House,19000000,G-15,Islamabad,5,For Sale,5,8.0,190.0,182.03
+Flat,3200000,Korangi,Karachi,2,For Sale,2,4.0,32.0,33.07
+Flat,3000000,Delhi Colony,Karachi,2,For Sale,3,4.0,30.0,30.25
+House,25000000,Krishan Nagar,Lahore,6,For Sale,6,8.0,250.0,256.66
+House,15000000,Lahore Medical Housing Society,Lahore,4,For Sale,4,10.0,150.0,151.49
+House,5200000,Gadap Town,Karachi,3,For Sale,2,3.5,52.0,52.25
+Flat,6500000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.0,65.0,68.4
+House,13000000,G-13,Islamabad,4,For Sale,4,4.0,130.0,120.17
+House,37500000,G-13,Islamabad,6,For Sale,6,10.0,375.0,378.99
+House,32500000,Architects Engineers Housing Society,Lahore,5,For Sale,5,20.0,325.0,317.73
+House,12000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,4,7.0,120.0,120.3
+Flat,3700000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,2.4,37.0,34.08
+Flat,8500000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,7.1,85.0,84.53
+Flat,16000000,Scheme 33,Karachi,4,For Sale,4,12.4,160.0,159.72
+House,13500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,135.0,134.9
+Flat,2800000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,3.1,28.0,25.96
+Flat,4600000,Malir,Karachi,3,For Sale,3,4.2,46.0,45.99
+House,6500000,Wahdat Colony,Lahore,2,For Sale,4,3.0,65.0,66.59
+House,6500000,Township,Lahore,3,For Sale,2,2.5,65.0,64.04
+House,17500000,Bahria Town,Lahore,5,For Sale,5,8.0,175.0,161.58
+House,7700000,Ghauri Town,Islamabad,4,For Sale,3,5.0,77.0,74.75
+Flat,18000000,Clifton,Karachi,3,For Sale,3,8.0,180.0,183.65
+Flat,13000000,Garden West,Karachi,3,For Sale,3,6.7,130.0,125.44
+Flat,19000000,DHA Defence,Karachi,3,For Sale,3,8.9,190.0,200.45
+House,21000000,DHA Defence,Lahore,3,For Sale,4,10.0,210.0,224.57
+House,22500000,Bahria Town,Lahore,6,For Sale,5,10.0,225.0,211.28
+Flat,6500000,Nazimabad,Karachi,3,For Sale,2,4.0,65.0,67.7
+House,37000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,6,20.0,370.0,361.11
+House,21000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,210.0,194.11
+House,19500000,Wapda Town,Lahore,5,For Sale,4,10.0,195.0,192.4
+House,7200000,Palm City,Rawalpindi,3,For Sale,3,7.0,72.0,74.27
+House,9000000,Canal Garden,Lahore,5,For Sale,4,5.0,90.0,82.91
+Flat,5600000,Bahria Town,Lahore,2,For Sale,2,2.6,56.0,55.62
+Flat,39500000,Cantt,Karachi,4,For Sale,4,13.2,395.0,401.79
+House,23000000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,5,10.0,230.0,214.15
+House,21300000,Jubilee Town,Lahore,6,For Sale,6,10.0,213.0,218.59
+House,5000000,Shershah Colony - Raiwind Road,Lahore,3,For Sale,3,3.0,50.0,53.08
+House,37500000,Bahria Town,Lahore,6,For Sale,6,20.0,375.0,358.4
+House,35000000,Gulberg Town,Karachi,5,For Sale,6,8.0,350.0,373.51
+House,16500000,Bahria Town,Lahore,7,For Sale,5,10.0,165.0,173.32
+House,3800000,Bhara kahu,Islamabad,2,For Sale,3,4.0,38.0,40.52
+House,18000000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,180.0,177.16
+House,9000000,Lahore Medical Housing Society,Lahore,3,For Sale,3,5.0,90.0,83.44
+House,29000000,Kuri Road,Islamabad,5,For Sale,4,20.0,290.0,293.92
+House,32500000,DHA Defence,Lahore,6,For Sale,5,20.0,325.0,329.59
+House,24800000,State Life Housing Society,Lahore,5,For Sale,5,10.0,248.0,231.66
+House,15000000,Park View Villas,Lahore,5,For Sale,5,10.0,150.0,151.87
+House,12000000,Dhok Elahi Baksh,Rawalpindi,4,For Sale,4,4.0,120.0,116.96
+House,28500000,DHA Defence,Lahore,5,For Sale,4,10.0,285.0,303.81
+Flat,12500000,Gulberg,Islamabad,2,For Sale,2,6.9,125.0,127.96
+House,12500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,125.0,132.27
+House,22400000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,224.0,208.74
+Flat,9000000,Gulistan-e-Jauhar,Karachi,3,For Sale,2,6.7,90.0,91.49
+House,16000000,Wapda Town,Lahore,4,For Sale,4,5.0,160.0,148.96
+Flat,5000000,Aisha Manzil,Karachi,2,For Sale,2,3.4,50.0,48.62
+House,30000000,Askari,Lahore,5,For Sale,4,12.0,300.0,283.36
+Flat,4600000,DHA Defence,Islamabad,1,For Sale,1,4.3,46.0,47.14
+Flat,4000000,North Karachi,Karachi,4,For Sale,4,4.8,40.0,37.25
+House,10000000,Farooqabad,Faisalabad,2,For Sale,3,4.0,100.0,95.08
+Flat,9500000,Garden West,Karachi,3,For Sale,2,3.8,95.0,95.59
+House,25500000,Fazaia Housing Scheme,Lahore,6,For Sale,5,20.0,255.0,258.02
+House,19200000,Architects Engineers Housing Society,Lahore,7,For Sale,5,10.0,192.0,201.63
+House,42500000,DHA Defence,Lahore,7,For Sale,6,20.0,425.0,447.35
+House,41000000,DHA Defence,Lahore,6,For Sale,5,20.0,410.0,426.75
+House,12000000,Paragon City,Lahore,4,For Sale,3,5.0,120.0,126.5
+Flat,3700000,Khayaban-e-Amin,Lahore,1,For Sale,2,5.0,37.0,39.18
+House,6500000,Bin Qasim Town,Karachi,5,For Sale,5,3.2,65.0,68.25
+House,7500000,Korangi,Karachi,1,For Sale,1,4.8,75.0,77.32
+House,14500000,Ittifaq Town,Lahore,6,For Sale,5,10.0,145.0,155.58
+House,8500000,Friends Colony,Rawalpindi,3,For Sale,2,7.0,85.0,84.29
+House,19000000,D-12,Islamabad,3,For Sale,3,4.0,190.0,176.78
+Flat,3965000,I-12,Islamabad,2,For Sale,2,4.2,39.65,41.63
+House,8500000,Bani Gala,Islamabad,3,For Sale,2,8.0,85.0,81.05
+House,9800000,Sir Syed Chowk,Rawalpindi,2,For Sale,2,5.0,98.0,103.24
+Flat,33000000,Cantt,Karachi,3,For Sale,3,11.4,330.0,322.76
+Flat,12500000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,4,8.0,125.0,127.38
+Flat,4300000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.2,43.0,41.86
+Flat,17700000,Islamabad Highway,Islamabad,3,For Sale,3,10.5,177.0,187.14
+House,6800000,Green Cap Housing Society,Lahore,4,For Sale,4,5.0,68.0,70.05
+House,7000000,Korangi,Karachi,5,For Sale,6,4.8,70.0,73.84
+Flat,8500000,Islamabad - Murree Expressway,Islamabad,2,For Sale,2,10.0,85.0,84.09
+Flat,9500000,Scheme 33,Karachi,3,For Sale,3,6.0,95.0,98.83
+House,20000000,Wapda Town,Lahore,5,For Sale,5,10.0,200.0,200.17
+Flat,4300000,Gadap Town,Karachi,2,For Sale,2,4.0,43.0,39.63
+House,18800000,Architects Engineers Housing Society,Lahore,5,For Sale,4,10.0,188.0,192.34
+House,42500000,DHA Defence,Karachi,5,For Sale,4,6.0,425.0,435.14
+House,3300000,Sufiabad,Lahore,2,For Sale,1,3.0,33.0,35.24
+House,35000000,DHA Defence,Karachi,5,For Sale,4,4.0,350.0,324.55
+House,22500000,Allama Iqbal Town,Lahore,5,For Sale,5,10.0,225.0,234.42
+Flat,2200000,North Karachi,Karachi,2,For Sale,2,2.8,22.0,21.09
+House,14500000,Bahria Town Karachi,Karachi,4,For Sale,4,8.0,145.0,140.3
+Flat,2500000,Bahria Town Rawalpindi,Rawalpindi,1,For Sale,2,5.0,25.0,23.88
+House,15500000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,155.0,164.43
+Flat,10000000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,5,5.9,100.0,97.24
+House,27500000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,11.0,275.0,274.16
+House,7300000,Bahria Town,Lahore,2,For Sale,2,5.0,73.0,70.11
+House,5500000,Naz Town,Lahore,4,For Sale,3,5.0,55.0,55.1
+Flat,7000000,Garden West,Karachi,2,For Sale,2,5.6,70.0,70.0
+Flat,14000000,Airport,Karachi,3,For Sale,3,8.4,140.0,143.8
+House,13500000,Manzoor Colony,Karachi,5,For Sale,6,4.0,135.0,136.22
+House,22500000,DHA Defence,Lahore,4,For Sale,3,5.0,225.0,235.24
+Flat,22500000,Old Queens Road,Karachi,3,For Sale,3,8.7,225.0,207.95
+House,15000000,Johar Town,Lahore,4,For Sale,4,8.0,150.0,144.82
+Upper Portion,17000000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,6.4,170.0,177.51
+House,8300000,Central Park Housing Scheme,Lahore,5,For Sale,4,8.4,83.0,80.5
+House,21000000,Bani Gala,Islamabad,5,For Sale,5,15.0,210.0,214.53
+Flat,5600000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,56.0,59.02
+Flat,4500000,North Nazimabad,Karachi,3,For Sale,4,2.6,45.0,46.91
+Flat,5000000,North Nazimabad,Karachi,2,For Sale,2,3.8,50.0,46.2
+House,28000000,Federal B Area,Karachi,4,For Sale,5,4.8,280.0,289.89
+Flat,7500000,DHA Defence,Lahore,2,For Sale,2,4.5,75.0,75.19
+House,10000000,Bagh-e-Korangi,Karachi,3,For Sale,3,6.4,100.0,101.42
+House,11500000,Bahria Town Karachi,Karachi,3,For Sale,3,5.0,115.0,115.33
+House,6800000,Korangi,Karachi,2,For Sale,4,4.8,68.0,65.17
+House,9700000,Canal Garden,Lahore,5,For Sale,5,5.0,97.0,102.62
+House,41500000,DHA Defence,Lahore,6,For Sale,5,20.0,415.0,418.16
+House,38000000,State Life Housing Society,Lahore,7,For Sale,6,20.0,380.0,352.81
+Flat,32500000,DHA Defence,Karachi,3,For Sale,3,7.6,325.0,326.68
+House,17500000,DHA Defence,Lahore,3,For Sale,3,5.0,175.0,168.55
+House,22000000,Bahria Orchard,Lahore,3,For Sale,4,20.0,220.0,217.88
+House,15500000,Tricon Village,Lahore,5,For Sale,3,10.0,155.0,147.63
+Flat,3350000,Mehmoodabad,Karachi,2,For Sale,3,3.6,33.5,32.4
+House,7000000,Bedian Road,Lahore,4,For Sale,5,4.0,70.0,65.51
+House,16000000,Bahria Town Rawalpindi,Rawalpindi,4,For Sale,5,8.0,160.0,172.4
+House,11000000,Park View Villas,Lahore,4,For Sale,4,5.0,110.0,105.0
+House,3800000,GT Road,Lahore,3,For Sale,4,2.5,38.0,40.5
+House,30500000,DHA Defence,Lahore,5,For Sale,4,10.0,305.0,305.32
+House,19500000,Gulistan-e-Jauhar,Karachi,4,For Sale,4,4.8,195.0,208.92
+House,12000000,North Karachi,Karachi,5,For Sale,4,4.8,120.0,114.68
+House,21000000,Bahria Town,Lahore,5,For Sale,5,10.0,210.0,213.21
+House,9000000,Chaklala Scheme,Rawalpindi,4,For Sale,4,5.0,90.0,91.99
+Flat,42500000,Cantt,Karachi,3,For Sale,3,11.6,425.0,408.69
+House,9500000,Bahria Town,Lahore,4,For Sale,3,5.0,95.0,99.52
+House,3000000,Jaranwala Road,Faisalabad,2,For Sale,2,2.5,30.0,31.01
+House,8000000,Sanda,Lahore,4,For Sale,3,4.0,80.0,74.48
+House,29000000,Shadbagh,Lahore,6,For Sale,6,13.0,290.0,281.07
+House,30000000,Sunny Park,Lahore,5,For Sale,5,20.0,300.0,322.96
+Flat,5000000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,3.3,50.0,50.76
+House,2950000,DHA Defence,Islamabad,2,For Sale,2,5.0,29.5,29.37
+House,6800000,Nemat Colony No 2,Faisalabad,4,For Sale,3,3.0,68.0,69.03
+House,20000000,College Road,Lahore,3,For Sale,3,20.0,200.0,199.5
+House,3000000,Dhok Sayedan Road,Rawalpindi,1,For Sale,3,2.7,30.0,31.63
+House,21000000,Scheme 33,Karachi,4,For Sale,4,8.0,210.0,195.69
+Flat,20800000,F-11,Islamabad,3,For Sale,3,7.1,208.0,209.93
+House,13000000,Ali View Park,Lahore,3,For Sale,3,6.0,130.0,123.07
+House,13500000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,135.0,145.15
+Flat,4000000,Gulshan-e-Ravi,Lahore,2,For Sale,2,4.0,40.0,40.99
+House,8200000,Cricketer Villas,Lahore,4,For Sale,3,4.0,82.0,86.6
+House,8000000,Gulshan Abad,Rawalpindi,4,For Sale,4,10.0,80.0,82.37
+House,19200000,Bahria Orchard,Lahore,4,For Sale,4,20.0,192.0,202.35
+House,18000000,Nasheman-e-Iqbal,Lahore,5,For Sale,5,10.0,180.0,167.69
+House,6200000,Harbanspura,Lahore,3,For Sale,3,3.0,62.0,59.54
+House,6800000,Adiala Road,Rawalpindi,4,For Sale,4,5.0,68.0,70.34
+House,25000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,10.0,250.0,265.59
+House,9700000,Gadap Town,Karachi,3,For Sale,3,6.4,97.0,89.35
+House,22000000,Gulzar-e-Quaid Housing Society,Rawalpindi,4,For Sale,5,15.0,220.0,203.16
+Flat,8500000,G-11,Islamabad,2,For Sale,2,4.2,85.0,84.48
+House,4900000,Ghauri Town,Islamabad,3,For Sale,2,5.0,49.0,45.35
+Flat,4200000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,5.3,42.0,43.93
+House,26500000,G-13,Islamabad,5,For Sale,5,7.0,265.0,278.93
+Penthouse,20000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,13.3,200.0,207.09
+House,20000000,Punjab Govt Employees Society,Lahore,6,For Sale,6,10.0,200.0,191.0
+Flat,3800000,North Karachi,Karachi,2,For Sale,2,3.2,38.0,39.41
+House,23500000,Margalla Town,Islamabad,4,For Sale,4,8.0,235.0,243.2
+Flat,14500000,Jamshed Town,Karachi,3,For Sale,3,6.2,145.0,137.76
+House,11500000,Bahria Town,Lahore,4,For Sale,3,5.0,115.0,111.97
+Flat,19000000,Askari,Lahore,3,For Sale,3,10.0,190.0,195.9
+House,23800000,PIA Housing Scheme,Lahore,7,For Sale,5,10.0,238.0,227.95
+House,35500000,DHA Defence,Lahore,6,For Sale,5,20.0,355.0,380.93
+House,19000000,Paragon City,Lahore,5,For Sale,4,10.0,190.0,188.2
+House,4500000,Bani Gala,Islamabad,3,For Sale,3,7.0,45.0,43.49
+House,11500000,Bahria Town,Lahore,4,For Sale,3,5.0,115.0,113.46
+Flat,7200000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,72.0,76.68
+House,18800000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,188.0,174.71
+Flat,7750000,Gulberg,Lahore,1,For Sale,1,2.0,77.5,82.52
+House,17000000,Airport Housing Society,Rawalpindi,4,For Sale,4,10.0,170.0,168.84
+House,20000000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,10.0,200.0,199.15
+Flat,8500000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,4.2,85.0,85.51
+Flat,22500000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,6.7,225.0,207.59
+House,24000000,State Life Housing Society,Lahore,6,For Sale,5,10.0,240.0,222.02
+Flat,4500000,Gulistan-e-Jauhar,Karachi,2,For Sale,2,2.9,45.0,46.95
+Flat,6500000,Bahria Town Karachi,Karachi,2,For Sale,2,4.2,65.0,69.75
+House,3500000,Al Rehman Garden,Lahore,3,For Sale,3,3.0,35.0,36.04
+House,33000000,G-8,Islamabad,4,For Sale,4,9.0,330.0,315.72
+Flat,12000000,Gulistan-e-Jauhar,Karachi,3,For Sale,3,6.7,120.0,118.59
+Flat,22500000,DHA Defence,Karachi,4,For Sale,3,5.3,225.0,225.18
+House,12300000,DHA Defence,Lahore,4,For Sale,3,5.0,123.0,121.05
+House,11000000,Sabzazar Scheme,Lahore,4,For Sale,4,5.0,110.0,114.77
+Flat,2300000,Gulistan-e-Jauhar,Karachi,1,For Sale,1,2.2,23.0,23.09
+Upper Portion,23000000,Nazimabad,Karachi,5,For Sale,6,12.6,230.0,233.08
+House,12000000,Malir,Karachi,4,For Sale,5,4.8,120.0,117.91
+Flat,9271000,Bahria Town Karachi,Karachi,2,For Sale,2,5.6,92.71,87.51
+Penthouse,31500000,PCSIR Housing Scheme,Lahore,3,For Sale,3,12.0,315.0,309.03
+House,9500000,Liaquatabad,Karachi,4,For Sale,5,3.2,95.0,98.6
+House,17500000,Cantt,Lahore,5,For Sale,4,10.0,175.0,175.48
+House,3650000,Adiala Road,Rawalpindi,2,For Sale,2,3.0,36.5,39.26
+House,10800000,Bahria Town,Lahore,4,For Sale,3,5.0,108.0,114.17
+House,5000000,Airport Housing Society,Rawalpindi,2,For Sale,2,4.0,50.0,53.95
+House,35000000,Gulshan-e-Iqbal Town,Karachi,4,For Sale,3,9.6,350.0,333.47
+House,20900000,Bahria Town Karachi,Karachi,3,For Sale,3,8.0,209.0,212.46
+Lower Portion,7500000,Gulshan-e-Iqbal Town,Karachi,2,For Sale,2,3.6,75.0,80.58
+House,25000000,Gadap Town,Karachi,6,For Sale,6,9.3,250.0,256.0
+House,9000000,Allama Iqbal Town,Lahore,2,For Sale,3,3.0,90.0,87.77
+House,6800000,Eden,Lahore,2,For Sale,3,3.5,68.0,66.09
+House,41000000,DHA Defence,Lahore,5,For Sale,4,10.0,410.0,409.34
+House,35000000,Garden Town,Lahore,4,For Sale,4,26.0,350.0,339.21
+House,42500000,Bahria Town Rawalpindi,Rawalpindi,6,For Sale,5,20.0,425.0,417.8
+House,10000000,Eden,Lahore,3,For Sale,3,7.0,100.0,98.16
+House,38000000,DHA Defence,Lahore,5,For Sale,5,20.0,380.0,376.36
+House,13500000,F-17,Islamabad,4,For Sale,4,8.0,135.0,144.07
+House,19000000,Bahria Town Rawalpindi,Rawalpindi,5,For Sale,4,10.0,190.0,196.03
+House,12500000,National Police Foundation O-9,Islamabad,4,For Sale,4,10.0,125.0,116.68
+House,7500000,Jamil Town,Lahore,4,For Sale,3,4.0,75.0,73.41
+House,24200000,Bahria Orchard,Lahore,4,For Sale,4,20.0,242.0,245.23
+House,23100000,Raiwind Road,Lahore,4,For Sale,4,10.0,231.0,225.71
+House,4000000,Tajpura,Lahore,3,For Sale,3,3.0,40.0,39.82
+House,18000000,DHA Defence,Lahore,4,For Sale,3,5.0,180.0,167.49
+House,13000000,Marghzar Officers Colony,Lahore,2,For Sale,2,10.0,130.0,128.98
+House,18500000,Bahria Orchard,Lahore,4,For Sale,4,20.0,185.0,195.9
+Flat,11500000,North Nazimabad,Karachi,3,For Sale,3,6.9,115.0,119.63
+House,7500000,Dhok Kashmirian,Rawalpindi,3,For Sale,6,5.0,75.0,74.44
+House,12500000,Township,Lahore,4,For Sale,4,5.0,125.0,116.95
+House,15000000,Pak Arab Housing Society,Lahore,3,For Sale,3,5.0,150.0,141.03
+House,4000000,Adiala Road,Rawalpindi,2,For Sale,2,3.0,40.0,40.32
+House,12500000,PWD Housing Scheme,Islamabad,3,For Sale,2,9.3,125.0,119.91
+House,3200000,Al Rehman Garden,Lahore,5,For Sale,3,3.0,32.0,34.22
+House,12500000,Bahria Town Karachi,Karachi,2,For Sale,2,5.0,125.0,130.63
+House,16500000,Bahria Town Karachi,Karachi,3,For Sale,3,6.0,165.0,177.86
+House,26000000,Wapda Town,Lahore,5,For Sale,5,10.0,260.0,274.74
+Flat,4800000,Gadap Town,Karachi,2,For Sale,2,4.0,48.0,48.06
+Flat,5500000,Gulistan-e-Jauhar,Karachi,3,For Sale,2,4.0,55.0,52.47
+House,4500000,Liaquatabad,Karachi,2,For Sale,6,3.0,45.0,47.93
+Upper Portion,7500000,Gulshan-e-Iqbal Town,Karachi,3,For Sale,3,4.8,75.0,76.32
+House,9200000,Dream Avenue Lahore,Lahore,3,For Sale,3,4.0,92.0,95.9
+House,16500000,DHA Defence,Lahore,3,For Sale,3,5.0,165.0,160.35
